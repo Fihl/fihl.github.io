@@ -16,4 +16,4 @@
 
 
 ## Feedback
-[Please join the facebook group: iceKeyer](https://www.facebook.com/groups/oz1aab)
+[For more, and discussions, please join my facebook group](https://www.facebook.com/groups/oz1aab)
