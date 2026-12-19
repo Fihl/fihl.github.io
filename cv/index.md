@@ -56,7 +56,7 @@ Main interests, technical:
 ||Test program for this too.|DSP, fx til PSK.
 ||VoIP, now with VoiceLogger (wav files)
 |2006 |Eksperiments with VHF radio and communication of GPS information, what later becomes interGATE, our fleet system (on GMS, SINE,..). |PoC (=ptt på gsm) Senere er denne knap forsvundet igen fra non-smart-phones
-|2007 |interGATE hardware, controlling standard Garmin GPS using own designed and build hardware, on GSM radio. 800 units sold dansk-software-til-800-politibiler-og-12-vagtcentraler
+|2007 |interGATE hardware, controlling standard Garmin GPS using own designed and build hardware, on GSM radio. 800 units sold dansk-software-til-800-politibiler-og-12-vagtcentraler|Scout at Egedal KFUM Spejderne
 |2008 |VoIP, even more functionality
 |2009 |COP15 = Lots of Tetra interfaces	
 |2010 |Tetra	
@@ -79,7 +79,7 @@ Main interests, technical:
 |2021 ||Working QO-100 satellite
 |2022 |TDC Erhverv, Systems Architect, mostly 1-1-2 software |Lots of CW hardware
 |2025 |Still 1-1-2, through 25 years |Fihl Labs, CVR:60386153
-|||Scout through 18 years
+|2026 |100% retired |Still scout
 
 In general, lots of bits & bytes still left in my head  
 
