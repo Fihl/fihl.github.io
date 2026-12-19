@@ -12,8 +12,4 @@ Home, sweet home
 | Facebook hobby, radio |  [https://www.facebook.com/groups/oz1aab](https://www.facebook.com/groups/oz1aab)|
 | LinkedIn |  [https://www.linkedin.com/in/christenfihl/](https://www.linkedin.com/in/christenfihl/)|
 
-![Brain](picts/GeorgGearløs.webp)
-
-![Brain2](picts/GeorgGearløs.webp){width=50 height=50}
-
-![Brain3](picts/GeorgGearløs.webp){width=100}
+![Brain](picts/GeorgG.jpeg)

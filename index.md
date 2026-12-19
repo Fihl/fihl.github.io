@@ -21,4 +21,6 @@
 
 [My RBN station **OZ1AAB**](https://beta.reversebeacon.net/main.php?zoom=57.0,6.0,2.00&rows=100&spotters=1&max_age=3,hours&spotter_call=oz1aab&hide=distance_mi)  
 
+![Brain](picts/GeorgG.jpeg)
+
 [Beer thanks, if you like my stuff](https://www.buymeacoffee.com/Fihl)  
